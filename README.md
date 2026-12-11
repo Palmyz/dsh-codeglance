@@ -30,7 +30,7 @@
 
 ```powershell
 # 1. 取代码
-git clone https://github.com/palmyer/dsh-codeglance.git C:\Users\<你>\workspace\dsh-codeglance
+git clone https://github.com/Palmyz/dsh-codeglance.git C:\Users\<你>\workspace\dsh-codeglance
 
 # 2. 链到 profile（Windows 需要开发者模式或管理员权限才能建软链接）
 New-Item -ItemType SymbolicLink `
@@ -118,7 +118,7 @@ The idea is JetBrains' CodeGlance — except it shrinks a *conversation*, not co
 ### Install
 
 ```powershell
-git clone https://github.com/palmyer/dsh-codeglance.git C:\Users\<you>\workspace\dsh-codeglance
+git clone https://github.com/Palmyz/dsh-codeglance.git C:\Users\<you>\workspace\dsh-codeglance
 New-Item -ItemType SymbolicLink `
   -Path   "$env:USERPROFILE\.dsh\profiles\desktop\node_modules\@local\dsh-codeglance" `
   -Target "C:\Users\<you>\workspace\dsh-codeglance"
